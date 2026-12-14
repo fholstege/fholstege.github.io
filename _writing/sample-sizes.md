@@ -9,7 +9,7 @@ Suppose we want to test whether an AI model can exhibit a prohibited behaviour. 
 to classify the model as problematic (e.g. generating non-consensual intimate imagery).
 Having many interactions without violations does not mean the model is incapable of this behaviour - it might simply be rare. How many interactions should you test?
 
-Let $y_i\in\{0,1\}$ indicate whether interaction $i$ contains a violation. Assume that we identify violations perfectly, keep the model fixed, and draw interactions independently from the same evaluation distribution. Then $y_i\overset{\mathrm{i.i.d.}}{\sim}\operatorname{Bernoulli}(\mu)$, where $\mu$ is the violation probability.
+Let $y_i\in\{0,1\}$ indicate whether interaction $i$ contains a violation. Assume that we identify violations perfectly, keep the model fixed, and draw interactions independently from the same distribution. Then $y_i\overset{\mathrm{i.i.d.}}{\sim}\operatorname{Bernoulli}(\mu)$, where $\mu$ is the violation probability.
 
 A standard approach would be to compare the null hypothesis $H_0:\mu=\mu_0$ with an alternative $H_A:\mu\neq\mu_0$, for a reference probability $\mu_0$. Here we consider the special case $\mu_0=0$. Since probabilities cannot be negative, the hypotheses become
 
