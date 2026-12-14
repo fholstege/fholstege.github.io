@@ -69,21 +69,9 @@ a:focus-visible {
   text-underline-offset: 4px;
 }
 
-.home-header {
-  display: flex;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  padding: 0 5vw;
-  min-height: 54px;
-  background: var(--bg);
-  font-size: 14px;
-}
-
 .sidebar {
   position: sticky;
-  top: 82px;
+  top: 32px;
   font-size: 14px;
 }
 
@@ -155,7 +143,7 @@ a:focus-visible {
 }
 
 .content-section {
-  scroll-margin-top: 82px;
+  scroll-margin-top: 32px;
 }
 
 .content-section + .content-section {
@@ -503,7 +491,8 @@ mjx-container {
 
   .section-nav {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: clamp(12px, 4vw, 20px);
     margin-bottom: 24px;
   }
 }
